@@ -41,7 +41,7 @@ config.json
 # Personal lessons - keep only demo lessons
 lessons/*
 !lessons/W01-D01_SAMPLE.json
-!lessons/W01-D02_TECH_TEST.json
+!lessons/W01-D02_SAMPLE.json
 
 # IDE
 .idea/
@@ -57,3 +57,9 @@ dist/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Setup state and incomplete downloads
+.setup_complete
+*.part
+.venv_backup/
+*.backup

@@ -1,3 +1,5 @@
+> Cài máy mới: xem README.md và nhấp đúp setup.bat trước. Phần cài đặt cũ bên dưới dành cho máy đã chuẩn bị môi trường. Bản source này có W01-D02_SAMPLE.json; không kèm W01-D02_TECH_TEST.json được nhắc trong hướng dẫn cũ.
+
 # Gym Listening Generator V3 — local preview release
 
 ## Cài đặt một lần (Windows)

@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "lesson_id": "W01-D02",
+  "title": "Daily Work — Developer Conversations",
+  "mode": "sample",
+  "target_minutes": [
+    3,
+    5
+  ],
+  "voices": {
+    "dev": "am_fenrir",
+    "lead": "am_michael"
+  },
+  "turns": [
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I write code and fix bugs every day.",
+      "vi": "Tôi viết code và sửa lỗi mỗi ngày.",
+      "speed": 0.85,
+      "pause": 2.2
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I write code and fix bugs every day.",
+      "vi": "Tôi viết code và sửa lỗi mỗi ngày.",
+      "speed": 1,
+      "pause": 2.5
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "lead",
+      "en": "I review code before I deploy the application.",
+      "vi": "Tôi review code trước khi triển khai ứng dụng.",
+      "speed": 0.85,
+      "pause": 2.2
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "lead",
+      "en": "I review code before I deploy the application.",
+      "vi": "Tôi review code trước khi triển khai ứng dụng.",
+      "speed": 1,
+      "pause": 2.5
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I test the API and update the ticket.",
+      "vi": "Tôi kiểm thử API và cập nhật ticket.",
+      "speed": 0.85,
+      "pause": 2.2
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I test the API and update the ticket.",
+      "vi": "Tôi kiểm thử API và cập nhật ticket.",
+      "speed": 1,
+      "pause": 2.5
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "lead",
+      "en": "I found a problem during testing.",
+      "vi": "Tôi phát hiện một vấn đề trong lúc kiểm thử.",
+      "speed": 0.85,
+      "pause": 2.2
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "lead",
+      "en": "I found a problem during testing.",
+      "vi": "Tôi phát hiện một vấn đề trong lúc kiểm thử.",
+      "speed": 1,
+      "pause": 2.5
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I make progress on my task every day.",
+      "vi": "Mỗi ngày tôi đều có tiến triển trong công việc.",
+      "speed": 0.85,
+      "pause": 2.2
+    },
+    {
+      "scene": "Clear to natural",
+      "speaker": "dev",
+      "en": "I make progress on my task every day.",
+      "vi": "Mỗi ngày tôi đều có tiến triển trong công việc.",
+      "speed": 1,
+      "pause": 2.5
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "lead",
+      "en": "Hey, morning! How's your task going?",
+      "vi": "Chào buổi sáng! Công việc của bạn thế nào rồi?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "dev",
+      "en": "Pretty well. I'm still working on the login feature.",
+      "vi": "Khá ổn. Tôi vẫn đang làm tính năng đăng nhập.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "lead",
+      "en": "Nice. What did you do yesterday?",
+      "vi": "Tốt đấy. Hôm qua bạn đã làm gì?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "dev",
+      "en": "I fixed a bug and ran a few tests.",
+      "vi": "Tôi đã sửa một lỗi và chạy vài bài kiểm thử.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "lead",
+      "en": "Did you find any other issues?",
+      "vi": "Bạn có phát hiện vấn đề nào khác không?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "dev",
+      "en": "Yeah, I found a problem during testing. The API returns an error.",
+      "vi": "Có, tôi phát hiện một vấn đề trong lúc kiểm thử. API trả về lỗi.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "lead",
+      "en": "Got it. What will you do today?",
+      "vi": "Hiểu rồi. Hôm nay bạn sẽ làm gì?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "dev",
+      "en": "I'll fix the issue and ask QA to retest.",
+      "vi": "Tôi sẽ sửa lỗi và nhờ QA kiểm thử lại.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "lead",
+      "en": "Okay. Any blockers?",
+      "vi": "Được rồi. Có trở ngại nào không?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Morning standup",
+      "speaker": "dev",
+      "en": "Not right now. I'll let you know if I need help.",
+      "vi": "Hiện tại thì không. Tôi sẽ báo bạn nếu cần hỗ trợ.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "dev",
+      "en": "Hey, can you take a look at my pull request?",
+      "vi": "Này, bạn có thể xem qua pull request của tôi không?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "lead",
+      "en": "Sure. Did you test the API?",
+      "vi": "Được chứ. Bạn đã kiểm thử API chưa?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "dev",
+      "en": "Yeah, the tests passed. I wrote a short summary in the ticket, too.",
+      "vi": "Rồi, các bài kiểm thử đều đạt. Tôi cũng đã viết một bản tóm tắt ngắn trong ticket.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "lead",
+      "en": "Great. Is there anything I should know?",
+      "vi": "Tốt lắm. Có điều gì tôi cần biết không?",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "dev",
+      "en": "There's a small risk with the new feature. I mentioned it in the ticket.",
+      "vi": "Có một rủi ro nhỏ với tính năng mới. Tôi đã đề cập đến nó trong ticket.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "lead",
+      "en": "Okay, let's review the code first. We can merge it after it's approved.",
+      "vi": "Được rồi, hãy review code trước. Chúng ta có thể merge sau khi nó được duyệt.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Code review conversation",
+      "speaker": "dev",
+      "en": "Sounds good. Thanks for your help.",
+      "vi": "Nghe ổn đấy. Cảm ơn bạn đã giúp đỡ.",
+      "speed": 1,
+      "pause": 0.65
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "dev",
+      "en": "I'm running late for the standup.",
+      "vi": "Tôi đang bị trễ buổi standup.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "lead",
+      "en": "Please send a quick message to the team.",
+      "vi": "Hãy gửi một tin nhắn ngắn cho nhóm nhé.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "dev",
+      "en": "I'm waiting for the build to finish.",
+      "vi": "Tôi đang đợi quá trình build hoàn thành.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "lead",
+      "en": "Let me know if the build fails again.",
+      "vi": "Hãy báo tôi nếu build lại thất bại.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "dev",
+      "en": "I update the status when I make progress.",
+      "vi": "Tôi cập nhật trạng thái khi công việc có tiến triển.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "lead",
+      "en": "Ask for clarification if the requirement is not clear.",
+      "vi": "Hãy hỏi để làm rõ nếu yêu cầu chưa rõ.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "dev",
+      "en": "We need to reduce the risk before we deploy.",
+      "vi": "Chúng ta cần giảm thiểu rủi ro trước khi triển khai.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Natural variations",
+      "speaker": "lead",
+      "en": "We need to remove the blocker first.",
+      "vi": "Chúng ta cần loại bỏ trở ngại trước tiên.",
+      "speed": 1,
+      "pause": 2.3
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "lead",
+      "en": "What did the developer do yesterday?",
+      "vi": "Hôm qua lập trình viên đã làm gì?",
+      "speed": 0.95,
+      "pause": 6
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "dev",
+      "en": "He fixed a bug and ran a few tests.",
+      "vi": "Anh ấy đã sửa một lỗi và chạy vài bài kiểm thử.",
+      "speed": 1,
+      "pause": 2
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "lead",
+      "en": "When did he find the problem?",
+      "vi": "Anh ấy phát hiện vấn đề khi nào?",
+      "speed": 0.95,
+      "pause": 6
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "dev",
+      "en": "He found it during testing.",
+      "vi": "Anh ấy phát hiện vấn đề trong lúc kiểm thử.",
+      "speed": 1,
+      "pause": 2
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "lead",
+      "en": "When can they merge the pull request?",
+      "vi": "Khi nào họ có thể merge pull request?",
+      "speed": 0.95,
+      "pause": 6
+    },
+    {
+      "scene": "Listen and respond",
+      "speaker": "dev",
+      "en": "They can merge it after it is approved.",
+      "vi": "Họ có thể merge sau khi pull request được duyệt.",
+      "speed": 1,
+      "pause": 2
+    },
+    {
+      "scene": "English recap",
+      "speaker": "dev",
+      "en": "I write code, fix bugs, and test APIs. I review code before I deploy.",
+      "vi": "Tôi viết code, sửa lỗi và kiểm thử API. Tôi review code trước khi triển khai.",
+      "speed": 1,
+      "pause": 2
+    },
+    {
+      "scene": "English recap",
+      "speaker": "lead",
+      "en": "Keep the team updated, ask for help when you need it, and mention any risks.",
+      "vi": "Hãy cập nhật thông tin cho nhóm, nhờ hỗ trợ khi cần và đề cập đến mọi rủi ro.",
+      "speed": 1,
+      "pause": 2
+    }
+  ]
+}

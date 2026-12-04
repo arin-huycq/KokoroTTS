@@ -1,0 +1,14 @@
+{
+  "engine": "Kokoro ONNX",
+  "speaker1": "am_fenrir",
+  "speaker2": "am_michael",
+  "speed": 1.0,
+  "pause": 0.45,
+  "subtitle": "Off",
+  "formats": [
+    "mp3",
+    "mp4",
+    "srt",
+    "txt"
+  ]
+}

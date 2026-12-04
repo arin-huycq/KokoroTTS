@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "lesson_id": "W01-D01",
+  "title": "First day in an international backend team",
+  "mode": "dialogue_sample",
+  "target_minutes": [
+    3,
+    5
+  ],
+  "voices": {
+    "dev": "am_michael",
+    "lead": "am_fenrir"
+  },
+  "turns": [
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Hey, good morning! You must be Alex. Welcome to the team.",
+      "vi": "Chào buổi sáng! Chắc bạn là Alex. Chào mừng bạn đến với nhóm.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Yeah, that's me. Nice to meet you, Ben. Thanks for having me.",
+      "vi": "Vâng, tôi đây. Rất vui được gặp anh, Ben. Cảm ơn anh đã chào đón tôi.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Of course. So, what kind of work do you do?",
+      "vi": "Tất nhiên rồi. Vậy bạn làm công việc gì?",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "I'm a backend developer. I work with Java and Spring Boot, mostly.",
+      "vi": "Tôi là lập trình viên backend. Tôi chủ yếu làm việc với Java và Spring Boot.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Oh, nice. Do you have experience with REST APIs?",
+      "vi": "Ồ, hay đấy. Bạn có kinh nghiệm với REST API không?",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Yeah, I do. I build APIs and work with databases.",
+      "vi": "Có. Tôi xây dựng API và làm việc với cơ sở dữ liệu.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Great. What database do you usually use?",
+      "vi": "Tốt. Bạn thường sử dụng cơ sở dữ liệu nào?",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Mostly PostgreSQL. I've used MySQL, too, but not as much.",
+      "vi": "Chủ yếu là PostgreSQL. Tôi cũng từng dùng MySQL, nhưng không nhiều bằng.",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Okay, cool. We use PostgreSQL here, so that works out well.",
+      "vi": "Được, hay đấy. Ở đây chúng tôi dùng PostgreSQL, vậy thì thuận lợi rồi.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "That's great. Is the team pretty big?",
+      "vi": "Tốt quá. Nhóm có khá đông người không?",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Not really. There are five of us on the backend team.",
+      "vi": "Không hẳn. Nhóm backend của chúng tôi có năm người.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Oh, okay. I'm happy to join the team. Let me know if you need anything.",
+      "vi": "Ồ, được. Tôi rất vui được gia nhập nhóm. Cứ cho tôi biết nếu anh cần gì nhé.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "Will do. I'll introduce you to everyone after the meeting.",
+      "vi": "Được thôi. Tôi sẽ giới thiệu bạn với mọi người sau cuộc họp.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "By the way, do you have a few minutes before the meeting?",
+      "vi": "À này, bạn có vài phút trước cuộc họp không?",
+      "speed": 1.0,
+      "pause": 0.5
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Yeah, of course. What's up?",
+      "vi": "Vâng, tất nhiên. Có việc gì vậy?",
+      "speed": 1.0,
+      "pause": 0.5
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "I'd like you to meet another Java developer on the team. He can help you get started.",
+      "vi": "Tôi muốn bạn gặp một lập trình viên Java khác trong nhóm. Anh ấy có thể giúp bạn bắt đầu.",
+      "speed": 1.0,
+      "pause": 0.5
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "That'd be great. I'm still new here, so I've got a lot of questions.",
+      "vi": "Thế thì tốt quá. Tôi vẫn còn mới ở đây nên có nhiều câu hỏi.",
+      "speed": 1.0,
+      "pause": 0.5
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "lead",
+      "en": "No problem. We all have questions when we join a new team.",
+      "vi": "Không sao. Ai cũng có câu hỏi khi gia nhập một nhóm mới.",
+      "speed": 1.0,
+      "pause": 0.5
+    },
+    {
+      "scene": "First day on the team",
+      "speaker": "dev",
+      "en": "Thanks, Ben. I really appreciate it.",
+      "vi": "Cảm ơn anh Ben. Tôi rất trân trọng điều đó.",
+      "speed": 1.0,
+      "pause": 2.2
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Hey, Alex. Got a minute? How's it going so far?",
+      "vi": "Chào Alex. Bạn có rảnh một phút không? Mọi chuyện đến giờ thế nào?",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "Yeah, pretty good. I'm still looking at the login feature.",
+      "vi": "Vâng, khá ổn. Tôi vẫn đang xem phần tính năng đăng nhập.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Okay. Are you working on the backend or the frontend?",
+      "vi": "Được. Bạn đang làm backend hay frontend?",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "The backend. I'm working on a small API with another developer.",
+      "vi": "Backend. Tôi đang làm một API nhỏ cùng một lập trình viên khác.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Right. Is this your first time working with this project?",
+      "vi": "Hiểu rồi. Đây là lần đầu bạn làm với dự án này à?",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "Yeah, it is. I know Java, but I'm still learning how this project works.",
+      "vi": "Vâng, đúng vậy. Tôi biết Java, nhưng vẫn đang tìm hiểu dự án này hoạt động thế nào.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Sure, that takes time. Do you need any help with the code?",
+      "vi": "Ừ, việc đó cần thời gian. Bạn có cần hỗ trợ gì với code không?",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "Not right now, thanks. I just have a quick question about the database.",
+      "vi": "Bây giờ thì chưa, cảm ơn anh. Tôi chỉ có một câu hỏi nhanh về cơ sở dữ liệu.",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Sure, what's up?",
+      "vi": "Được, có chuyện gì vậy?",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "Do we have a test database? I don't want to use the production database.",
+      "vi": "Chúng ta có cơ sở dữ liệu kiểm thử không? Tôi không muốn dùng cơ sở dữ liệu production.",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Yep. I'll send you the link. You can use that for your tests.",
+      "vi": "Có. Tôi sẽ gửi bạn đường dẫn. Bạn có thể dùng nó để kiểm thử.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "Perfect, thanks. I'll take a look at it after lunch.",
+      "vi": "Tuyệt, cảm ơn anh. Tôi sẽ xem sau bữa trưa.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "lead",
+      "en": "Sounds good. Just let me know if you run into any issues.",
+      "vi": "Được đấy. Cứ báo tôi nếu bạn gặp vấn đề gì.",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "A quick check-in",
+      "speaker": "dev",
+      "en": "I will. Thanks for the help.",
+      "vi": "Tôi sẽ báo. Cảm ơn anh đã giúp.",
+      "speed": 1.0,
+      "pause": 2.2
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Hey, Ben. Do you have a second? I wanted to ask you something.",
+      "vi": "Chào Ben. Anh có rảnh một chút không? Tôi muốn hỏi anh một việc.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "Yeah, sure. What's on your mind?",
+      "vi": "Ừ, được chứ. Bạn đang nghĩ đến chuyện gì?",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "How long have you worked here?",
+      "vi": "Anh làm ở đây bao lâu rồi?",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "About three years. I work as a developer, but I also help manage the team.",
+      "vi": "Khoảng ba năm. Tôi làm lập trình viên, nhưng cũng hỗ trợ quản lý nhóm.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Oh, cool. Do you still write code every day?",
+      "vi": "Ồ, hay đấy. Anh vẫn viết code mỗi ngày à?",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "Most days, yeah. I work on backend services and review code with the team.",
+      "vi": "Hầu hết các ngày, đúng vậy. Tôi làm các dịch vụ backend và review code cùng nhóm.",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Nice. I work in software development, too. I really enjoy building backend services.",
+      "vi": "Hay đấy. Tôi cũng làm trong lĩnh vực phát triển phần mềm. Tôi rất thích xây dựng các dịch vụ backend.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "Good to hear. Do you work with the frontend team much?",
+      "vi": "Rất vui khi nghe vậy. Bạn có thường làm việc với nhóm frontend không?",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Sometimes. We talk about APIs and new features. I like working with other developers.",
+      "vi": "Thỉnh thoảng. Chúng tôi trao đổi về API và các tính năng mới. Tôi thích làm việc cùng các lập trình viên khác.",
+      "speed": 1.0,
+      "pause": 0.55
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "That's good. We have a short meeting every morning. You'll meet the frontend guys there.",
+      "vi": "Tốt đấy. Chúng tôi có một cuộc họp ngắn mỗi sáng. Bạn sẽ gặp các bạn frontend ở đó.",
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Oh, okay. What time does the meeting start?",
+      "vi": "Ồ, được. Cuộc họp bắt đầu lúc mấy giờ?",
+      "speed": 1.0,
+      "pause": 0.45
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "At nine. It usually takes about ten minutes. Nothing too long.",
+      "vi": "Lúc chín giờ. Thường mất khoảng mười phút thôi. Không lâu lắm.",
+      "speed": 1.0,
+      "pause": 0.65
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "dev",
+      "en": "Got it. I'll see you there tomorrow, then.",
+      "vi": "Hiểu rồi. Vậy hẹn gặp anh ở đó ngày mai.",
+      "speed": 1.0,
+      "pause": 0.35
+    },
+    {
+      "scene": "Getting to know a teammate",
+      "speaker": "lead",
+      "en": "Sounds good. See you tomorrow!",
+      "vi": "Được đấy. Hẹn gặp bạn ngày mai!",
+      "speed": 1.0,
+      "pause": 2.2
+    }
+  ]
+}

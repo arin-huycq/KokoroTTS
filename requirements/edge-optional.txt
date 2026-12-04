@@ -1,0 +1,2 @@
+# Optional Windows worker add-on. Install only with explicit --with-edge.
+edge-tts==7.4.2

@@ -4,12 +4,12 @@ cd /d "%~dp0"
 echo === KokoroTTS setup ===
 set "PYTHONUTF8=1"
 if exist ".venv\Scripts\python.exe" (
-  ".venv\Scripts\python.exe" -c "import sys,struct; assert (3,10) <= sys.version_info[:2] <= (3,12) and struct.calcsize('P') == 8" >nul 2>&1
+  ".venv\Scripts\python.exe" -c "import sys,struct; assert sys.version_info[:2] == (3,12) and struct.calcsize('P') == 8" >nul 2>&1
   if not errorlevel 1 goto existing
   echo Existing .venv is incompatible or broken. Rename it to .venv_backup and try again.
   goto failed
 )
-for %%V in (3.12 3.11 3.10) do (
+for %%V in (3.12) do (
   py -%%V -c "import struct; assert struct.calcsize('P') == 8" >nul 2>&1
   if not errorlevel 1 (
     py -%%V setup_kokoro.py
@@ -17,7 +17,7 @@ for %%V in (3.12 3.11 3.10) do (
     goto success
   )
 )
-python -c "import sys,struct; assert (3,10) <= sys.version_info[:2] <= (3,12) and struct.calcsize('P') == 8" >nul 2>&1
+python -c "import sys,struct; assert sys.version_info[:2] == (3,12) and struct.calcsize('P') == 8" >nul 2>&1
 if errorlevel 1 goto missing
 python setup_kokoro.py
 if errorlevel 1 goto failed

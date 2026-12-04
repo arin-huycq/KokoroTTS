@@ -16,12 +16,12 @@ Setup báo rõ nếu không tìm thấy Python phù hợp; không tự cài ph�
 Cài Python **3.12 64-bit** từ https://www.python.org/downloads/windows/ (Windows installer 64-bit).
 Trong bộ cài, bật Python Launcher, Tcl/Tk và `Add python.exe to PATH`.
 Đóng cửa sổ setup cũ rồi nhấp đúp `setup.bat` lại.
-Setup chấp nhận Python 3.10–3.12 64-bit để giới hạn phạm vi tương thích của bộ dependency hiện tại.
+Setup yêu cầu Python 3.12 64-bit; snapshot lấy từ môi trường Python 3.12.10 đã chạy Kokoro.
 Nếu `.venv` cũ bị hỏng hoặc không tương thích, đóng ứng dụng, đổi tên nó thành `.venv_backup` rồi chạy setup lại.
 
 ## Setup làm gì?
 
-- Tạo `.venv` nếu chưa có, cài đúng `requirements_V3.txt` (kokoro-onnx 0.6.1 theo source).
+- Tạo `.venv` nếu chưa có, cài theo `requirements_V3.lock.txt` (17 phiên bản lấy từ môi trường đã hoạt động).
 - Kiểm tra Tkinter, dependency, FFmpeg; tải hai tài nguyên từ release của dự án kokoro-onnx:
   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
@@ -32,12 +32,12 @@ Nếu `.venv` cũ bị hỏng hoặc không tương thích, đóng ứng dụng,
 
 Tài nguyên được kiểm tra độ dài tải và khả năng sử dụng, chưa có kiểm tra checksum cố định.
 Setup giữ nguyên cấu hình, bài học và file model đang có. Nếu model cũ lỗi, đổi tên file đó thành `.backup` rồi chạy lại.
-Các dependency ngoài kokoro-onnx chưa được khóa toàn bộ phiên bản; đây chưa phải môi trường tái lập tuyệt đối.
+Lock file cố định phiên bản package, không khóa hash wheel hoặc Python patch; chưa xác nhận cài mới trên Windows.
 
 ## Dùng hằng ngày
 
 Mở `run.bat`. Kokoro xử lý tại máy sau khi đã chuẩn bị đủ dữ liệu; Edge TTS cần Internet.
-Setup kiểm tra import Edge TTS nhưng không kiểm tra dịch vụ Edge trực tuyến.
+Edge TTS là tùy chọn ngoài lock CPU, không được setup cài hoặc kiểm tra mặc định. Nếu cần, xem README_V3.md; Edge chưa được kiểm thử và phiên bản chưa được khóa.
 Bài học JSON đặt vào `lessons`, bấm Refresh lessons. Hướng dẫn giao diện chi tiết ở `README_V3.md`.
 Nếu ứng dụng lỗi sau khi đổi thư viện hoặc cập nhật source, chạy `setup.bat` lại.
 
@@ -51,7 +51,7 @@ Code ứng dụng và các bài học được giữ nguyên từ bản gửi; c
 ## Đưa lên GitHub
 
 `.gitignore` bỏ môi trường, model, output, cache, config cá nhân, log; giữ hai bài SAMPLE.
-Các bài W01-D03 và W01-D04 vẫn có trong ZIP để giữ dữ liệu bạn gửi, nhưng bị ignore khi thêm mới vào Git.
+Các bài cá nhân ngoài hai SAMPLE bị ignore khi thêm mới vào Git.
 File đã được commit trước đó không tự bị bỏ khỏi lịch sử chỉ vì thêm `.gitignore`.
 Với lần push đã lỗi vì dung lượng, cần xử lý commit cũ riêng trước khi push lại; setup không sửa lịch sử Git.
 

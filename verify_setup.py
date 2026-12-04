@@ -4,7 +4,6 @@ import subprocess
 import numpy as np
 import soundfile as sf
 import imageio_ffmpeg
-import edge_tts
 from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).resolve().parent

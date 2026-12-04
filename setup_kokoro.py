@@ -68,15 +68,15 @@ def main():
     global LOG
     if os.name != 'nt':
         raise RuntimeError('This setup is for Windows. Use setup.bat on your PC.')
-    if not ((3, 10) <= sys.version_info[:2] <= (3, 12)) or struct.calcsize('P') != 8:
-        raise RuntimeError('Requires Python 3.10-3.12, 64-bit. Recommended: 3.12.')
+    if not (sys.version_info[:2] == (3, 12)) or struct.calcsize('P') != 8:
+        raise RuntimeError('Requires Python 3.12, 64-bit.')
     (ROOT / 'logs').mkdir(exist_ok=True)
     with (ROOT / 'logs/setup.log').open('w', encoding='utf-8') as log:
         LOG = log
         try:
             MARKER.unlink(missing_ok=True)
             say('[1/5] Checking source and Python environment')
-            for name in ('requirements_V3.txt', 'Gym_Listening_V3.py', 'lessons/W01-D01_SAMPLE.json'):
+            for name in ('requirements_V3.txt', 'requirements_V3.lock.txt', 'Gym_Listening_V3.py', 'lessons/W01-D01_SAMPLE.json'):
                 if not (ROOT / name).is_file():
                     raise RuntimeError('Missing ' + name + '. Extract the whole ZIP first.')
             python = ROOT / '.venv/Scripts/python.exe'
@@ -84,7 +84,7 @@ def main():
                 run([sys.executable, '-m', 'venv', ROOT / '.venv'])
             run([python, '-c', 'import tkinter; r=tkinter.Tk(); r.withdraw(); r.update(); r.destroy()'])
             say('[2/5] Installing dependencies (Internet required)')
-            run([python, '-m', 'pip', 'install', '-r', ROOT / 'requirements_V3.txt'])
+            run([python, '-m', 'pip', 'install', '-r', ROOT / 'requirements_V3.lock.txt'])
             run([python, '-m', 'pip', 'check'])
             say('[3/5] Preparing model and voices')
             for name in ASSETS:

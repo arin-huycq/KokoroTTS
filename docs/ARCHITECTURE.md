@@ -1,6 +1,28 @@
-# Architecture — V4 design draft
+# Architecture — V4 design and implementation map
 
-## Package layout (target, not implemented)
+
+## Current implementation map (snapshot e1e3a786)
+The original target below remains design intent. The source currently contains these concrete components; names ending in CPU are historical names, not CPU-only behavior.
+
+| ID | Responsibility | Current implementation |
+|---|---|---|
+| ARCH-01 | Composition and GUI | `Run_V4.bat` -> system `py -3.12` -> `src/gym_listening/main.py` -> `presentation/desktop.py` |
+| ARCH-02 | Domain and application | `domain/lesson.py`, `settings.py`, `validation.py`, `audio.py`, `resources.py`; `application/ports.py`, `speech.py`, `generation.py` |
+| ARCH-03 | Runtime selection and worker boundary | `infrastructure/hardware/selection.py` (`RuntimeSelection`), `cpu_registry.py` (`CpuRegistry`, `CpuJob`), `inventory.py`; `infrastructure/worker/cpu.py` |
+| ARCH-04 | Synthesis adapters | `infrastructure/tts/cpu.py` (`CpuEngine`, CPU and CUDA), `edge.py` (`EdgeEngine`) |
+| ARCH-05 | Storage and media | `infrastructure/storage/paths.py`, `assets.py`, `lesson_json.py`, `pcm_cache.py`, `preferences.py`; `infrastructure/media/renderer.py`, `text_tracks.py` |
+| ARCH-06 | Setup | `scripts/setup_v4.py:main` dispatches CPU `setup()` or lazy-imports `scripts/cuda_setup.py:install_cuda`; verifies assets and runtime. No Setup_V4.bat in snapshot. |
+| ARCH-07 | Benchmark and packaging | `scripts/benchmark_v4.py`, `benchmark_metrics.py`, `package_rc.py`; benchmark currently CPU-only; release manifest references missing `docs/RELEASE_CANDIDATE.md`. |
+
+All abbreviated package paths above are relative to `src/gym_listening/`. Current identifiers are not rename requests.
+
+### Setup call flow (observed)
+`py -3.12 scripts/setup_v4.py --profile cpu --install --download-assets` -> argument parsing -> `setup()` -> verified assets -> `.venv_v4_cpu` -> locked dependencies -> pip check -> FFmpeg -> CPU probe. CUDA `--profile cuda --install` -> `generation_slot` -> `prepare_assets` -> `install_cuda` -> `.venv_v4_cuda` -> single GPU ORT + local Kokoro variant -> CUDA probe. `--verify` does not install; no flags is plan only. Setup requires explicit install and asset download flags. CUDA does not automatically install CPU. DirectML is blocked.
+
+### Runtime call flow (observed)
+`Run_V4.bat` -> `main()` -> `Desktop` -> `RuntimeSelection.events()` -> `CpuRegistry` or `cuda_registry()` -> selected executable -> subprocess worker -> `CpuEngine` with explicit provider -> Kokoro -> generation/cache/renderer. Auto explains DirectML blocker then probes CUDA then CPU; explicit CUDA fails visibly; failure after successful selection does not restart on CPU. Probe and generation use separate workers. CUDA device_id is currently 0; adapter identity must not be inferred from this index. Edge uses CPU worker with online consent. See SPEC-002 and SPEC-003.
+
+## Package layout (original target)
 ```text
 src/gym_listening/
   __init__.py

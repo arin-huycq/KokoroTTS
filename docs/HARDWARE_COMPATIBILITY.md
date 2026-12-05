@@ -23,7 +23,11 @@ Upstream Kokoro example uses Kokoro.from_session(session, voices_path); verify t
 
 No claim of CUDA/DML speed or universal support until tested. Windows 10 support depends on chosen packages and driver. CPU fallback always remains a supported design path.
 
-## V4-004 local CPU verification
+## Historical verification and feasibility records
+
+Entries below describe the state at each task; later observations supersede earlier blockers for the tested CUDA profile only.
+
+### V4-004 local CPU verification
 
 Windows x64, Python 3.12.10, kokoro-onnx 0.6.1, onnxruntime 1.32.0, numpy 2.5.5.
 On the existing CPU environment, Kokoro.from_session accepted a CPU-only session.
@@ -33,7 +37,7 @@ CPUExecutionProvider. Observed worker priority was below normal, with 4 ORT
 intra-op threads and 1 inter-op thread; FFmpeg was configured for 2 threads.
 This is a local smoke test. Fresh CPU installation and GPU profiles remain pending.
 
-## V4-005 DirectML feasibility on Windows x64, Python 3.12.10
+### V4-005 DirectML feasibility on Windows x64, Python 3.12.10
 
 The kokoro_onnx 0.6.1 wheel declares an unconditional requirement on
 onnxruntime>=1.20.1. Its gpu extra names onnxruntime-gpu and has no DirectML
@@ -58,7 +62,7 @@ Kokoro dependency path resolves to the DirectML distribution alone. Then test
 in a clean environment with pip check, identify the DXGI adapter, synthesize
 uncached speech and inspect node placement as specified in T06.
 
-## V4-006 CUDA feasibility on Windows x64, CPython 3.12.10
+### V4-006 CUDA feasibility on Windows x64, CPython 3.12.10
 
 The installed kokoro-onnx 0.6.1 METADATA requires onnxruntime>=1.20.1
 unconditionally. Its gpu extra adds onnxruntime-gpu>=1.20.1 only when
@@ -112,3 +116,8 @@ Display names do not establish provider availability or DXGI device ordinals.
 The default CPU executable remains .venv_v4_cpu/Scripts/python.exe; pass
 --cpu-python with an explicit absolute path to verify a different local CPU
 interpreter. Exit codes are 0 for completion, 1 for failure and 2 for cancellation.
+
+## Current CUDA follow-up (snapshot)
+The original V4-006 blocker is superseded for one locally tested CUDA 11 profile only. `scripts/cuda_setup.py` fetches the pinned Kokoro 0.6.1 source archive with SHA-256 verification, changes its version to `0.6.1+v4.cuda11` and replaces the CPU ORT requirement with `onnxruntime-gpu==1.20.1`. The project uses the hash-pinned Microsoft CUDA 11 wheel and local NVIDIA DLL packages from `requirements/cuda11-win-py312.txt`, not the default CUDA 12/13 PyPI build. Do not generalize the tested profile to all NVIDIA GPUs or drivers. `pip check`, single distribution and real uncached speech are mandatory. CUDA dependency list is not a complete transitive lock. DirectML remains blocked; no DML environment verified. The runtime code selects CUDA device_id=0; discrete adapter identity is not proven by that index. Historical local result: GTX 1660 Ti, driver 512.78, 4392 CUDA / 458 CPU node executions, two voices, one-turn WAV with zero hits (reported in original TASKS.md). Node counts are not utilization or time shares. Fresh independent CUDA install and full GPU benchmark remain open.
+
+Current Auto implementation: DirectML blocker diagnostic -> CUDA probe -> CPU probe if CUDA missing/fails before generation. No implicit fallback after generation starts. Earlier DirectML-first language describes original design intent.

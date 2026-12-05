@@ -1,4 +1,4 @@
-# Windows CPU setup
+# Windows V4 setup — current CLI
 
 Use Windows x64 with Python 3.12. From the repository root, preview the setup
 plan, install the CPU runtime, then verify it offline:
@@ -9,8 +9,7 @@ py -3.12 scripts/setup_v4.py --install
 py -3.12 scripts/setup_v4.py --verify
 ```
 
-Open `Run_V4.bat` after verification. The launcher selects
-`.venv_v4_cpu\Scripts\python.exe` by default. Setup checks the isolated
+Open `Run_V4.bat` after verification. The launcher uses system `py -3.12` for Tkinter; the default CPU worker uses `.venv_v4_cpu\Scripts\python.exe`. Setup checks the isolated
 interpreter, the CPU package pins, pip dependency consistency, FFmpeg, both
 default voices at 24 kHz and CPU node placement. Repeating the install checks a
 healthy environment again. A failed verification exits with code 1.
@@ -46,3 +45,6 @@ installation and the optional Edge resolver plan were exercised.
 ## GPU profiles
 
 Run `py -3.12 scripts/setup_v4.py --profile cuda --install` to create the dedicated CUDA 11 environment. Use `--verify` for offline verification. Open Run_V4.bat, choose Kokoro ONNX and cuda, then Generate. DirectML remains unavailable.
+
+## Current limits and proposed installer
+No Setup_V4.bat exists in the snapshot. To install both profiles run CPU install (with `--download-assets` when missing) and CUDA install separately. CUDA alone does not install CPU. Use `--profile cuda --verify` for CUDA verification; CUDA is a local CUDA 11 profile, not universal NVIDIA support. Auto runtime selection never installs packages. The proposed V4-011 task adds a single setup entry point; until implemented and verified use the commands above. Root README may still describe V3; follow this guide.

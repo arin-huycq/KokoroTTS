@@ -1,35 +1,33 @@
 # AGENTS.md — Gym Listening Generator V4
 
-## Scope
-V4 is a Windows desktop local TTS application, not a web service. Preserve V3 on its confirmed branch `feature/gpu-acceleration`. Read the files below before editing; implement only the requested task ID. Historical design evidence (not a verified current Git baseline): KokoroTTS-main.zip commit d6f339780cc52962a6fefba488609b1b379a5c43 plus the separately delivered V3 dependency patch (local application launch confirmed; clean install not confirmed).
-
-## Git baseline and working branch
+## Identity and scope
 - Repository: https://github.com/arin-huycq/KokoroTTS
-- V3 reference branch (user confirmed): `feature/gpu-acceleration`. Remote reference: `origin/feature/gpu-acceleration`.
-- V4 working branch: `develop/v4` (proposed; verify with the user if a different branch is already in use).
-- Before editing, inspect `git status --short`, `git branch --show-current` and `git branch -a`. Resolve the V3 reference with `git rev-parse --verify origin/feature/gpu-acceleration` (or the local V3 branch when offline); record the exact commit and which ref was used. Do not assume that the old ZIP commit is the current branch tip. If remote information is stale or the ref is missing, report it; obtain approval before fetching if needed. Compare source using `git show <verified-ref>:<path>` or `git diff <verified-ref> HEAD` without switching to or modifying V3. Stop before edits if the working branch is V3 or the intended V4 branch is unclear. Never create `release/v3` merely because older documentation mentioned it.
+- Working branch: `develop/v4`; protected V3 reference: `feature/gpu-acceleration` (`origin/feature/gpu-acceleration`).
+- Windows desktop local TTS application; preserve V3 and schema v1. Do not rebuild V3 or restart completed work.
+- Documentation baseline: uploaded V4 snapshot `e1e3a786a4d875dca70b18cda9b537875e245936`; not a claim about current remote HEAD.
 
-## Required reading
-- docs/REQUIREMENTS.md: behavior and acceptance criteria
-- docs/ARCHITECTURE.md: package boundaries and job lifecycle
-- docs/HARDWARE_COMPATIBILITY.md: runtime isolation and provider verification
-- docs/JSON_CONTRACT.md and existing lesson_schema.json: immutable v1 lesson contract
-- docs/CONVENTIONS.md: implementation rules
-- docs/TEST_PLAN.md: verification
-- docs/DECISIONS.md and docs/TASKS.md: decisions and sequence
+## Routing and authority
+Read [docs/CONVENTIONS.md](docs/CONVENTIONS.md), [docs/STATUS.md](docs/STATUS.md), [docs/TASKS.md](docs/TASKS.md) and [docs/DECISIONS.md](docs/DECISIONS.md) first. Resolve the requested ID in the task index; read its detail file and every referenced section/ID, including applicable tests and traceability rows. Inspect actual source and tests before planning. Do not load unrelated feature specifications by default.
 
-## Rules
-- No hard-coded GPU vendor, user path, or assumption that all machines have a GPU. Windows x64, Python 3.12 initial target. CPU path must remain usable without GPU packages.
-- Do not install drivers, modify global Python, overwrite V3 .venv, silently download/install runtimes, or use paid APIs. Edge TTS explicitly opt-in; no Azure.
-- Do not install competing ONNX Runtime distributions in the same environment. Check Kokoro package metadata and supported session injection before changing dependencies; do not hide pip conflicts with --no-deps.
-- No silent CPU fallback or claims of GPU usage based solely on available providers. Log requested and actual execution, profile node placement for acceptance.
-- Preserve audio/subtitle formats and schema v1, local model reuse, cache and cancellation behavior. Never fabricate audio or benchmark results.
-- Keep GUI responsive; worker processes communicate structured events; UI changes only on Tk main thread. No GPU initialization on UI thread.
-- Never commit models, venvs, personal lesson files, cache, generated audio or logs. Review staged files before commit. No push or destructive git commands unless requested.
-- No new web server/database/microservices. Prefer standard library and small modules. No unrelated refactors.
+| Concern | Source of truth |
+|---|---|
+| Product goals and constraints | [REQUIREMENTS](docs/REQUIREMENTS.md) |
+| Feature behavior | [SPECIFICATIONS index](docs/specifications/README.md) |
+| Technical boundaries | [ARCHITECTURE](docs/ARCHITECTURE.md), [DECISIONS](docs/DECISIONS.md) |
+| Hardware eligibility | [HARDWARE_COMPATIBILITY](docs/HARDWARE_COMPATIBILITY.md) |
+| Data contract | [lesson_schema.json](lesson_schema.json) for shape; [JSON_CONTRACT](docs/JSON_CONTRACT.md) for semantics |
+| Task scope | [TASKS](docs/TASKS.md) -> task detail |
+| Verification | [TEST_PLAN](docs/testing/TEST_PLAN.md), [TEST_CASES](docs/testing/TEST_CASES.md) |
+| Cross-reference and evidence | [TRACEABILITY](docs/TRACEABILITY.md), [STATUS](docs/STATUS.md) |
 
-## Task workflow
-1. Inspect current branch and actual files; compare with baseline and note differences. Stop before overwriting uncommitted changes.
-2. State proposed file changes and task acceptance criteria; implement only current task.
-3. Run applicable tests; distinguish mocked, local CPU, real GPU and untested results.
-4. Report changed files, commands, test outcomes, limitations, and next task. Update docs/TASKS.md and DECISIONS.md only with evidence. Do not mark GPU supported until tested.
+A task cannot override a protected contract or accepted decision. Source code shows actual behavior, not automatic approval. A proposed spec is not a released feature. If requirements, decisions, specs or code disagree, report the conflict and ask before changing intended behavior. Missing references or unmet dependencies block affected implementation; do not invent requirements.
+
+## Execution workflow
+1. Inspect `git status --short`, `git branch --show-current`, `git branch -a`, `git rev-parse HEAD`. Stop before edits on the wrong branch or before overwriting unrelated changes. Resolve V3 ref using `git rev-parse --verify origin/feature/gpu-acceleration` or local branch when needed; record ref and SHA. Report stale/missing refs; ask before fetching. Compare via `git show <ref>:<path>` without switching V3.
+2. Resolve one requested task, scope, dependencies, referenced specifications and test IDs. State proposed files and acceptance criteria. A read-only review request is not permission to code. Proposed tasks need explicit approval.
+3. Implement only the approved task within scope. Preserve architecture and contracts; ask before material scope expansion.
+4. Run relevant tests. Report commands, host, exit codes, counts, skips and artifacts; distinguish mocked tests, CPU, real GPU and untested. Never fabricate metrics or assume a provider list proves GPU work.
+5. Update task evidence, STATUS and TRACEABILITY consistently; append decision updates only with evidence and approval. Mark `READY_FOR_REVIEW`, not accepted, until owner review. Report changed files, requirement/spec/test mapping, failures, limitations and recommended next task. Stop.
+
+## Global guardrails
+No driver/global Python installation, paid API, Azure service, unapproved network/runtime/model downloads, destructive Git operations, commits or pushes without permission. Edge online use is opt-in. Never mix ORT distributions or bypass dependency checks. Keep CPU independently usable, V3 untouched, GUI responsive, worker events structured, and personal lessons/models/venvs/cache/output/logs out of Git. No silent fallback, schema edits, unrelated refactors, services or databases. See linked sources for detailed rules.
